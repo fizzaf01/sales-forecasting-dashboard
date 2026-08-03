@@ -2,7 +2,9 @@
 
 ## Overview
 This project is an interactive sales forecasting dashboard built using Streamlit and Python. It analyzes historical sales data, provides interactive visualizations, and predicts future sales trends to support data-driven business decisions.
+## 📸 Dashboard Preview
 
+![Sales Forecasting Dashboard](dashboard.png)
 ---
 
 ## Features
