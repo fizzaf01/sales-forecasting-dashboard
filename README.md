@@ -30,7 +30,7 @@ This project is an interactive sales forecasting dashboard built using Streamlit
 
 ## Dataset
 
-**Dataset:** `Wallmart Data Analysis and Forecasting.xlsx`
+**Dataset:** `Walmart Data Analysis and Forecasting.xlsx`
 
 The dataset contains historical sales information used for analysis and forecasting.
 
@@ -64,7 +64,7 @@ streamlit run sales_forecasting.py
 sales-forecasting-dashboard/
 │
 ├── sales_forecasting.py
-├── Wallmart Data Analysis and Forecasting.xlsx
+├── Walmart Data Analysis and Forecasting.xlsx
 ├── requirements.txt
 ├── README.md
 ├── LICENSE
